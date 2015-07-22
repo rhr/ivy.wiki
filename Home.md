@@ -17,6 +17,7 @@
  * perform PICs
  * reconstruct ancestral states
  * phylorate plot
+ * BiSSE?
  * LTT plot?
  * Interaction with lagrange?
 
@@ -25,4 +26,5 @@
 * tree data structure
  * node traversal
  * modifying a tree? (drop nodes, etc.)
+ * make a tree ultrametric?
 * reading and writing trees
