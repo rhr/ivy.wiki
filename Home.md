@@ -12,6 +12,7 @@
  * collapse selected nodes to polytomy?
  * juxtaposed trees
  * displaying bootstrap values
+ * alignment figures
 * performing analyses
  * read in character values
  * perform PICs
